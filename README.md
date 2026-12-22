@@ -38,6 +38,12 @@ The dataset is historical rather than a live real-time feed. Run `python src/dow
 - Live demo: `https://customer-churn-workshop-wgxw9svqueah7dwax7jpfq.streamlit.app/`
 - Source code: `https://github.com/JaiAakash21/customer-churn-workshop`
 
+## Sample judge demo video
+
+`demo_video/ChurnLens-sample-judge-demo.mp4` is a two-minute narrated walkthrough for practice. It uses illustrated screens and real project metrics. The sample 49.3% probability came from the deployed app's default form during verification. For the workshop, show the live app URL above or record the app running in your browser if a screen recording is required.
+
+The spoken text is in `demo_video/narration.txt`. `demo_video/make_video.py` regenerates the video; it requires `edge-tts`, `imageio-ffmpeg`, and Pillow in addition to the project requirements.
+
 ## What this project demonstrates
 
 - Pandas cleaning, exploratory analysis, and feature engineering

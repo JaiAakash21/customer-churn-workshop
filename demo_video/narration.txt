@@ -1,0 +1,11 @@
+Good morning judges. This is ChurnLens, our customer churn prediction and segmentation project. We ask two practical questions: which customers may leave, and what can a retention team do about it?
+
+We use the public IBM Telco Customer Churn dataset with seven thousand and forty three customers. About twenty six point five percent churned. Our proposed model is a soft voting ensemble combining logistic regression and random forest.
+
+In the live app, we enter a customer's tenure, charges, contract, internet service, and payment method. Here is an illustrative twelve month customer on a month to month contract. The app also accepts billing and technical support details.
+
+Clicking Predict churn risk returns a probability. With the default example, the deployed app showed forty nine point three percent, just below our fifty percent demonstration threshold. This probability helps prioritize outreach; the retention team still reviews each case.
+
+We evaluate on held out test data. The ensemble achieved F one of zero point six two nine, recall of zero point seven three five, precision of zero point five four nine, and R O C A U C of zero point eight four two. Recall means it identified about seventy four percent of actual churners.
+
+Finally, K means clustering creates four customer segments. One shorter tenure group has a forty four point seven percent churn rate and may benefit from onboarding support. Other groups suggest loyalty rewards, bundle offers, or technical help. These are prototype recommendations requiring business validation. Thank you, we are ready for questions.
