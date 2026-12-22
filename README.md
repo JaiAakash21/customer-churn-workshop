@@ -44,6 +44,8 @@ The dataset is historical rather than a live real-time feed. Run `python src/dow
 
 The spoken text is in `demo_video/narration.txt`. `demo_video/make_video.py` regenerates the video; it requires `edge-tts`, `imageio-ffmpeg`, and Pillow in addition to the project requirements.
 
+For a website based walkthrough, use `demo_video/ChurnLens-live-website-walkthrough.mp4`. It is a narrated sequence of captures from the deployed app showing inputs, the actual 73.6% example prediction, model metrics, and the customer segment table. Follow `demo_video/live_walkthrough_script.txt` when practicing. The website captures are arranged as timed steps; this file is not a continuous screen recording.
+
 ## What this project demonstrates
 
 - Pandas cleaning, exploratory analysis, and feature engineering

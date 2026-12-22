@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 .DS_Store
 demo_video/rendered/
+demo_video/live_rendered/

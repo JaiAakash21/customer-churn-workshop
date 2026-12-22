@@ -1,0 +1,9 @@
+First, open the live ChurnLens website. Introduce the project in one sentence: we estimate customer churn risk and connect it to practical retention insights. Show the customer input form.
+
+For the example, set tenure to three months, monthly charges to ninety, and total charges to two hundred and seventy. Keep the contract as month to month. This represents a newer customer with a flexible contract.
+
+Choose fiber optic internet, electronic check, paperless billing, and no technical support. Explain that these inputs are features from the public IBM telecom dataset. Then click Predict churn risk.
+
+The deployed model returns a seventy three point six percent churn probability for this example. Because that is above the demonstration threshold of fifty percent, the app flags high risk. This is a prioritization signal for a human retention team.
+
+Scroll down to the model snapshot and customer segment summary. Our proposed voting ensemble achieved test F one of zero point six two nine and R O C A U C of zero point eight four two. Segment one had a forty four point seven percent churn rate in the historical data, suggesting onboarding support as a possible retention action. The segment summary is population level; the app does not assign this individual customer to a cluster.
