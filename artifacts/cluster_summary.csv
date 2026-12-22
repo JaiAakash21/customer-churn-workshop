@@ -1,0 +1,5 @@
+Cluster,customers,churn_rate,avg_tenure,avg_monthly_charges,recommended_action
+0,1080,0.055,53.888,32.933,Loyalty rewards and annual-plan upgrade
+1,2216,0.447,17.019,80.018,Onboarding support and service education
+2,1939,0.151,59.369,92.854,Targeted discount or contract migration
+3,1808,0.291,9.381,34.948,Technical support and personalized bundle
