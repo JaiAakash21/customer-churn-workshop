@@ -16,7 +16,19 @@ if not (ARTIFACTS / "churn_model.joblib").exists():
     st.warning("No trained model found. Run `python src/download_data.py` and `python src/train.py` first.")
     st.stop()
 
-model = joblib.load(ARTIFACTS / "churn_model.joblib")
+try:
+    model = joblib.load(ARTIFACTS / "churn_model.joblib")
+except (AttributeError, ImportError, ModuleNotFoundError, ValueError):
+    # The serialized artifact may have been created with a different
+    # scikit-learn version. Rebuild the same proposed model from the bundled
+    # public CSV so the hosted demo remains reproducible across environments.
+    from src.train import add_features, build_models, load_data, make_preprocessor
+
+    live_df = add_features(load_data())
+    live_y = live_df.pop("ChurnFlag")
+    live_model = build_models(make_preprocessor(live_df))["Voting Ensemble"]
+    live_model.fit(live_df, live_y)
+    model = live_model
 metrics = pd.read_json(ARTIFACTS / "metrics.json", typ="series")
 
 left, right = st.columns([1, 1])
