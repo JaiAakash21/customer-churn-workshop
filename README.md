@@ -33,6 +33,11 @@ Public IBM Telco Customer Churn sample dataset, approximately 7,000 customer rec
 
 The dataset is historical rather than a live real-time feed. Run `python src/download_data.py` to download it reproducibly.
 
+## Live demo and source repository
+
+- Live demo: `https://customer-churn-workshop-wgxw9svqueah7dwax7jpfq.streamlit.app/`
+- Source code: `https://github.com/JaiAakash21/customer-churn-workshop`
+
 ## What this project demonstrates
 
 - Pandas cleaning, exploratory analysis, and feature engineering
